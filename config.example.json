@@ -1,0 +1,29 @@
+{
+  "settings": {
+    "user_agent": "PriceMonitorBot/1.0 (+youremail@example.com)",
+    "rate_limit_seconds": 5,
+    "alert_threshold_percent": 0,
+    "csv_path": "data/price_history.csv",
+    "excel_export": true,
+    "xlsx_path": "data/price_history.xlsx"
+  },
+  "email": {
+    "to": "youremail@example.com",
+    "from": "youremail@example.com"
+  },
+  "products": [
+    {
+      "name": "Example Product A",
+      "url": "https://example.com/product-a",
+      "selector": "span.price",
+      "currency": "USD"
+    },
+    {
+      "name": "Example Product B",
+      "url": "https://example.com/product-b",
+      "selector": "[data-price]",
+      "attribute": "data-price",
+      "currency": "MYR"
+    }
+  ]
+}
