@@ -26,7 +26,7 @@ for expensive SaaS monitoring tools.
 ## Install
 
 ```bash
-git clone https://github.com/<your-username>/price-monitor.git
+git clone https://github.com/oshr177/price-monitor.git
 cd price-monitor
 pip install -r requirements.txt
 ```
